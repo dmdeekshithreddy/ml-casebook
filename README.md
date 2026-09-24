@@ -1,4 +1,19 @@
+# ml-casebook
 
+My machine learning projects in one place, from linear regression and classification to training LLMs. Each project has its write-up and code in its own folder.
+
+## Projects
+
+| Project | Type | Folder | Status |
+|---|---|---|---|
+| House price prediction | Linear regression | `01-house-prices/` | In progress |
+| Spam classifier | Classification | `02-spam-classifier/` | Not started |
+
+## Folder layout
+
+Each project folder holds:
+- `README.md` with the problem, approach, and results
+- The code for the project
 
 
 ### Environment Setup
