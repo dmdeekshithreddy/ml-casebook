@@ -56,7 +56,18 @@ Columns:
 
 ## Mistakes and what I learned
 
-TODO
+### The sign of a coefficient
+
+The sign of a coefficient tells you which way that feature moves the prediction:
+
+- Positive coefficient: as the feature increases, z increases, and σ(z) moves toward 1 (approved).
+- Negative coefficient: as the feature increases, σ(z) moves toward 0 (rejected).
+
+Caveats:
+
+- This holds only when all the other features stay the same. If two features are correlated, a coefficient's sign can flip. `loan_amnt`, `person_income` and `loan_percent_income` could do this here.
+- The numerical features are scaled with `StandardScaler`. So each numerical coefficient is the change in z when that feature goes up by one standard deviation. That makes their sizes comparable.
+- A one-hot column's coefficient compares that category with the other categories of the same feature.
 
 ## Interview questions this case answers
 
